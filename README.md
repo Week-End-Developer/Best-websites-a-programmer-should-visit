@@ -250,6 +250,7 @@ When learning CS, there are some useful sites you must know to get always inform
 - [Seymour](https://harc.github.io/seymour-live2017) : Live Programming for the Classroom
 - [Code share](https://codeshare.io) : Share code in real-time with other developers
 - [Solid Tools for Developers](https://soliddevtools.com) : Online debugging tools for developers and system administrators
+- [ToolCascade](https://toolcascade.com/) : 80+ free browser-based tools (PDF, image, CSS generators, minifiers, timers, unit converters), everything runs client-side with no signup
 - [OS Query](https://osquery.io) : Easily ask questions about your Linux, Windows, and macOS infrastructure
 - [LaunchPad](https://launchpad.graphql.com) : Appollo launchepad for testing GraphQl queries
 - [GraphOnline](https://graphonline.ru/en/) : Useful tool for visualizing Graphs
